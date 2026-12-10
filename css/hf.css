@@ -1,0 +1,195 @@
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+  word-break: keep-all;
+}
+a {
+  color: inherit;
+  text-decoration: none;
+  /* cursor: none; */
+}
+button {
+  /* cursor: none; */
+}
+ul {
+  list-style: none;
+}
+body {
+  color: #fff;
+  cursor: none;
+  font-family: "IBM Plex Sans KR", sans-serif;
+}
+
+/* header */
+header {
+  width: 90%;
+  margin: 0px auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: absolute;
+  top: 0px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 999;
+  h1 {
+    font-size: 1rem;
+  }
+}
+.logo a {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+  img {
+    width: 50px;
+  }
+  .logo2 {
+    display: none;
+  }
+}
+.header_gnb {
+  display: flex;
+  gap: 3rem;
+  justify-content: center;
+  a {
+    display: block;
+    width: 100%;
+    height: 100%;
+    padding: 1rem;
+    font-size: 1.1rem;
+    font-weight: bold;
+  }
+  div {
+    width: 0.5rem;
+    height: 0.5rem;
+    border-radius: 50%;
+    margin: 0px auto;
+  }
+}
+.header_lnb {
+  font-size: 2rem;
+  padding: 1rem;
+  display: none;
+
+  i {
+    display: none;
+  }
+  .on {
+    display: block;
+  }
+}
+
+/* footer */
+footer {
+  background-color: #2a3941;
+  width: 100%;
+  margin-top: 200px;
+  padding: 2rem 3rem;
+  position: relative;
+  .footer_txt {
+    display: flex;
+    justify-content: space-between;
+    margin: 1rem 0rem;
+  }
+  .footer_left {
+    li {
+      margin-top: 1rem;
+      color: #ccc;
+    }
+  }
+  .footer_right {
+    display: flex;
+    gap: 1rem;
+    i {
+      font-size: 1.5rem;
+    }
+  }
+  p {
+    color: #555;
+  }
+}
+
+/* 마우스모양 */
+.cursor {
+  width: 2rem;
+  height: 2rem;
+  border-radius: 50%;
+  position: fixed;
+  transform: translate(-50%, -50%) rotateY(180deg);
+  z-index: 9999;
+  pointer-events: none;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  /* color: #f29985; */
+}
+
+/* 맨위로 */
+.sc_top {
+  width: 50px;
+  line-height: 50px;
+  text-align: center;
+  border-radius: 50%;
+  background-color: #888;
+  font-size: 0.8rem;
+  color: #fff;
+  position: fixed;
+  right: 50px;
+  bottom: 50px;
+  display: none;
+}
+/* 폰트호버 */
+.font_co:hover {
+  color: #f29985;
+  p {
+    color: #fff;
+  }
+}
+.menu_font_co:hover {
+  color: #f29985;
+  div {
+    background-color: #f29985;
+  }
+}
+/* 로고호버 */
+.logo:hover {
+  color: #f29985;
+  .logo1 {
+    display: none;
+  }
+  .logo2 {
+    display: block;
+  }
+}
+
+/* 미디어쿼리 */
+@media (max-width: 999px) {
+  .header_gnb {
+    display: none;
+    text-align: right;
+    color: #fff;
+    position: absolute;
+    top: 50px;
+    right: 0px;
+    div {
+      display: none;
+    }
+  }
+  .header_lnb {
+    display: block;
+  }
+  @media (max-width: 768px) {
+    footer {
+      .footer_txt {
+        display: block;
+      }
+      .footer_right {
+        margin-top: 1rem;
+        i {
+          font-size: 1.5rem;
+        }
+      }
+    }
+  }
+}
